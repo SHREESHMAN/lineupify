@@ -7,7 +7,7 @@
     "url": "https://github.com/SHREESHMAN/lineupify",
     "source": "github"
   },
-  "version": "0.6.0",
+  "version": "0.6.1",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/SHREESHMAN/lineupify/main/assets/icon.png",
@@ -22,7 +22,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "lineupify-mcp",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "transport": {
         "type": "stdio"
       },
