@@ -4,6 +4,12 @@ All notable changes to `lineupify-mcp` are listed here. The format follows [Keep
 
 ## Unreleased
 
+### Security
+
+- MCP SDK `@modelcontextprotocol/server` 2.0.0 → 2.3.1, for GHSA-jm63-cq47-j5jp, GHSA-46jr-4wx8-v453, GHSA-rvq5-wwqv-78pq and GHSA-f897-62hf-6gxq. All four are in the SDK's HTTP transport and bearer auth; Lineupify speaks stdio only and already builds a fresh server per connection, so it was not exploitable, but `npm audit` flagged it for anyone installing the package.
+- zod floor raised to 4.6.7 (GHSA-mrhx-c7xc-m3w5: memory exhaustion validating oversized constrained collections). Tool arguments are validated with zod, so this one was reachable in principle, from the MCP client.
+- Dev-only: vitest 4.1.12 (GHSA-qxg6-89mg-rqv8, GHSA-xp26-3454-mjgp), vite 8.4.5 (GHSA-p4f5-76q4-ffq7 and earlier dev-server advisories), and through the lockfile eslint 10.17 / typescript-eslint 8.77 (which move to minimatch 11.0.21, GHSA-c859-jr93-m5j4), cross-spawn 7.1.2 (GHSA-w3gc-668g-rf8f, GHSA-m6qr-m48x-3xhh), semver 7.8.6 (GHSA-rfgr-cjwv-66j6), brace-expansion and source-map-js. `npm audit` is clean.
+
 ### Changed
 
 - The project homepage is now the landing page at <https://shreeshman.github.io/lineupify/> rather than the README anchor: npm, the Claude Desktop bundle and the MCP Registry entry all point there.
